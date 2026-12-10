@@ -1,2 +1,0 @@
-user = lingesh
-mail = lingesh@gmail.com
